@@ -1,0 +1,7 @@
+.env
+*.json
+__pycache__/
+*.pyc
+logs/
+state/
+audit_*.md
